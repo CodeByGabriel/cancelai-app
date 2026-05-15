@@ -7,11 +7,16 @@ export function Footer() {
     <footer className="border-t border-border-default bg-card py-8 mt-auto transition-colors">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-foreground-muted text-center sm:text-left">
+          <a
+            href="https://www.linkedin.com/in/gabriel-f-santos-eng/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-foreground-muted text-center sm:text-left hover:text-brand-text transition-colors"
+          >
             Feito com{' '}
             <Heart className="inline-block w-4 h-4 text-red-500 fill-red-500 align-[-3px] mx-0.5" />
             {' '}para ajudar brasileiros a economizar
-          </p>
+          </a>
 
           <div className="flex items-center gap-6 text-sm text-foreground-muted">
             <span>Cancelai {new Date().getFullYear()}</span>
@@ -22,7 +27,7 @@ export function Footer() {
               Privacidade
             </a>
             <a
-              href="https://github.com/CodeByGabriel/cancelai"
+              href="https://github.com/CodeByGabriel/cancelai-app"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-brand-text transition-colors"
