@@ -1,0 +1,362 @@
+{
+  "groundTruth": {
+    "subscriptions": [
+      "netflix",
+      "spotify",
+      "youtube",
+      "amazon prime",
+      "disney",
+      "canva",
+      "chatgpt"
+    ]
+  },
+  "snapshot": {
+    "subscriptions": [
+      {
+        "id": "7a28457a-5dc3-46e3-91fe-69b1733b36e4",
+        "name": "ChatGPT Plus",
+        "originalNames": [
+          "CHATGPT PLUS"
+        ],
+        "monthlyAmount": 108.9,
+        "annualAmount": 1306.8,
+        "occurrences": 3,
+        "transactions": [
+          {
+            "date": "2024-12-12T03:00:00.000Z",
+            "amount": 108.9,
+            "description": "CHATGPT PLUS"
+          },
+          {
+            "date": "2024-11-12T03:00:00.000Z",
+            "amount": 108.9,
+            "description": "CHATGPT PLUS"
+          },
+          {
+            "date": "2024-10-12T03:00:00.000Z",
+            "amount": 108.9,
+            "description": "CHATGPT PLUS"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9052,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "software",
+        "cancelInstructions": "https://chat.openai.com/settings/subscription",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "de2c436d-5cfa-4286-a82f-a9ec2ff6d8ff",
+        "name": "Netflix",
+        "originalNames": [
+          "NETFLIX.COM"
+        ],
+        "monthlyAmount": 55.9,
+        "annualAmount": 670.8,
+        "occurrences": 3,
+        "transactions": [
+          {
+            "date": "2024-12-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          },
+          {
+            "date": "2024-11-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          },
+          {
+            "date": "2024-10-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9052,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://www.netflix.com/cancelplan",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "d3f25d7c-28a0-4201-920e-8843d9f24c24",
+        "name": "Canva Pro",
+        "originalNames": [
+          "PAG*Canva"
+        ],
+        "monthlyAmount": 34.99,
+        "annualAmount": 419.88,
+        "occurrences": 3,
+        "transactions": [
+          {
+            "date": "2024-12-20T03:00:00.000Z",
+            "amount": 34.99,
+            "description": "PAG*Canva"
+          },
+          {
+            "date": "2024-11-20T03:00:00.000Z",
+            "amount": 34.99,
+            "description": "PAG*Canva"
+          },
+          {
+            "date": "2024-10-20T03:00:00.000Z",
+            "amount": 34.99,
+            "description": "PAG*Canva"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9052,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "software",
+        "cancelInstructions": "https://www.canva.com/settings/billing",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "promo"
+      },
+      {
+        "id": "491ad04d-98ab-46b8-8e70-263691d536d6",
+        "name": "Disney+",
+        "originalNames": [
+          "DISNEY PLUS"
+        ],
+        "monthlyAmount": 33.9,
+        "annualAmount": 406.8,
+        "occurrences": 3,
+        "transactions": [
+          {
+            "date": "2024-12-03T03:00:00.000Z",
+            "amount": 33.9,
+            "description": "DISNEY PLUS"
+          },
+          {
+            "date": "2024-11-03T03:00:00.000Z",
+            "amount": 33.9,
+            "description": "DISNEY PLUS"
+          },
+          {
+            "date": "2024-10-03T03:00:00.000Z",
+            "amount": 33.9,
+            "description": "DISNEY PLUS"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9052,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://www.disneyplus.com/account",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "4e1334a9-5229-4d2f-b651-811c265e7492",
+        "name": "YouTube Premium",
+        "originalNames": [
+          "GOOGLE*YouTubePr"
+        ],
+        "monthlyAmount": 29.9,
+        "annualAmount": 358.8,
+        "occurrences": 3,
+        "transactions": [
+          {
+            "date": "2024-12-10T03:00:00.000Z",
+            "amount": 29.9,
+            "description": "GOOGLE*YouTubePr"
+          },
+          {
+            "date": "2024-11-10T03:00:00.000Z",
+            "amount": 29.9,
+            "description": "GOOGLE*YouTubePr"
+          },
+          {
+            "date": "2024-10-10T03:00:00.000Z",
+            "amount": 29.9,
+            "description": "GOOGLE*YouTubePr"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9052,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "music",
+        "cancelInstructions": "https://www.youtube.com/paid_memberships",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "c40d19d0-7e80-4ba6-804f-88179d0de216",
+        "name": "Spotify",
+        "originalNames": [
+          "SPOTIFY BRASIL"
+        ],
+        "monthlyAmount": 21.9,
+        "annualAmount": 262.8,
+        "occurrences": 3,
+        "transactions": [
+          {
+            "date": "2024-12-05T03:00:00.000Z",
+            "amount": 21.9,
+            "description": "SPOTIFY BRASIL"
+          },
+          {
+            "date": "2024-11-05T03:00:00.000Z",
+            "amount": 21.9,
+            "description": "SPOTIFY BRASIL"
+          },
+          {
+            "date": "2024-10-05T03:00:00.000Z",
+            "amount": 21.9,
+            "description": "SPOTIFY BRASIL"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9052,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "music",
+        "cancelInstructions": "https://www.spotify.com/br/account/subscription/",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "f45052c9-8350-4b72-8cf7-be4961a375f8",
+        "name": "Amazon",
+        "originalNames": [
+          "PAG*AmazonPrime"
+        ],
+        "monthlyAmount": 14.9,
+        "annualAmount": 178.8,
+        "occurrences": 3,
+        "transactions": [
+          {
+            "date": "2024-12-15T03:00:00.000Z",
+            "amount": 14.9,
+            "description": "PAG*AmazonPrime"
+          },
+          {
+            "date": "2024-11-15T03:00:00.000Z",
+            "amount": 14.9,
+            "description": "PAG*AmazonPrime"
+          },
+          {
+            "date": "2024-10-15T03:00:00.000Z",
+            "amount": 14.9,
+            "description": "PAG*AmazonPrime"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9052,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "other",
+        "cancelInstructions": "https://www.amazon.com.br/",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      }
+    ],
+    "summary": {
+      "totalMonthlySpending": 300.39,
+      "totalAnnualSpending": 3604.68,
+      "subscriptionCount": 7,
+      "highConfidenceCount": 7,
+      "mediumConfidenceCount": 0,
+      "lowConfidenceCount": 0,
+      "periodStart": "2024-10-01T03:00:00.000Z",
+      "periodEnd": "2024-12-28T03:00:00.000Z",
+      "transactionsAnalyzed": 71
+    },
+    "metadata": {
+      "processedAt": "2026-04-14T01:58:33.209Z",
+      "processingTimeMs": 23,
+      "filesProcessed": 1,
+      "bankFormatsDetected": [
+        "Nubank"
+      ],
+      "version": "1.0.0"
+    },
+    "warnings": [
+      "Canva Pro: R$34.99 esta abaixo da faixa tipica (possivel promocao)"
+    ],
+    "installments": [
+      {
+        "description": "CASAS BAHIA PARC 1/6",
+        "originalDescription": "CASAS BAHIA PARC 1/6",
+        "amount": 150,
+        "date": "2024-10-15T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 1,
+          "total": 6
+        }
+      },
+      {
+        "description": "CASAS BAHIA PARC 2/6",
+        "originalDescription": "CASAS BAHIA PARC 2/6",
+        "amount": 150,
+        "date": "2024-11-15T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 2,
+          "total": 6
+        }
+      },
+      {
+        "description": "MAGAZINE LUIZA PARCELA 1/3",
+        "originalDescription": "MAGAZINE LUIZA PARCELA 1/3",
+        "amount": 89.9,
+        "date": "2024-11-16T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 1,
+          "total": 3
+        }
+      },
+      {
+        "description": "CASAS BAHIA PARC 3/6",
+        "originalDescription": "CASAS BAHIA PARC 3/6",
+        "amount": 150,
+        "date": "2024-12-15T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 3,
+          "total": 6
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ══════════════════════════════════════════════════
+   Design Tokens — CSS Custom Properties
+   ══════════════════════════════════════════════════ */
+
+:root {
+  /* Fonts */
+  --font-display: 'Fraunces', 'Times New Roman', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+
+  /* Page — warm clay palette */
+  --color-bg: #FBF6F0;          /* clay-50: warm cream */
+  --color-bg-surface: #F5EBDD;  /* clay-100: card surfaces */
+  --color-bg-elevated: #EAD9BF; /* clay-200: elevated/dividers */
+  --color-bg-card: #FFFFFF;     /* white cards on cream bg */
+  --color-bg-card-soft: #FFFCF7;
+
+  /* Text — warm brown scale */
+  --color-text: #3A2A1F;           /* clay-800 */
+  --color-text-secondary: #4B3C2C; /* clay-700 */
+  --color-text-muted: #65503C;     /* clay-600 */
+  --color-text-faint: #8C6F52;     /* clay-500 */
+
+  /* Border */
+  --color-border: #EAD9BF;       /* clay-200 */
+  --color-border-strong: #D9C2A0; /* clay-300 */
+
+  /* Primary — terracotta brand */
+  --color-primary: #C4623F;       /* terracotta-500 */
+  --color-primary-soft: #FBEEE7;  /* terracotta-50 */
+  --color-primary-muted: #F4D6C5; /* terracotta-100 */
+  --color-primary-text: #7E3A22;  /* terracotta-700 */
+
+  /* Semantic states */
+  --color-success: #6B7A3F;       /* olive-600 */
+  --color-success-soft: #EAEED5;  /* olive-100 */
+  --color-warn: #B57E2C;          /* ochre-600 */
+  --color-warn-soft: #FBEACB;     /* ochre-100 */
+  --color-danger: #A23E2C;        /* rust-600 */
+  --color-danger-soft: #F4D6CF;   /* rust-100 */
+
+  /* Shadow — warm brown tint */
+  --color-shadow: rgba(58, 42, 31, 0.08);
+
+  /* Shimmer — warm clay tones */
+  --color-shimmer-from: #F5EBDD;
+  --color-shimmer-via: #EAD9BF;
+
+  /* Motion */
+  --easing-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.dark {
+  /* Dark mode — warm dark browns (not pure black) */
+  --color-bg: #1A130E;
+  --color-bg-surface: #211812;
+  --color-bg-elevated: #2C2017;
+  --color-bg-card: #211812;
+  --color-bg-card-soft: #261D14;
+
+  --color-text: #FBF6F0;
+  --color-text-secondary: #E5D7C4;
+  --color-text-muted: #B89B78;
+  --color-text-faint: #8C6F52;
+
+  --color-border: rgba(255, 240, 220, 0.08);
+  --color-border-strong: rgba(255, 240, 220, 0.16);
+
+  --color-primary: #DD8C66;           /* terracotta-300 — brighter for dark */
+  --color-primary-soft: rgba(196, 98, 63, 0.12);
+  --color-primary-muted: rgba(196, 98, 63, 0.22);
+  --color-primary-text: #E9B194;
+
+  --color-success: #B7C282;
+  --color-success-soft: rgba(107, 122, 63, 0.18);
+  --color-warn: #EDC585;
+  --color-warn-soft: rgba(181, 126, 44, 0.15);
+  --color-danger: #DD7E69;
+  --color-danger-soft: rgba(162, 62, 44, 0.18);
+
+  --color-shadow: rgba(0, 0, 0, 0.45);
+
+  --color-shimmer-from: #2C2017;
+  --color-shimmer-via: #3A2A1F;
+}
+
+/* ══════════════════════════════════════════════════
+   Base styles
+   ══════════════════════════════════════════════════ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-elevated);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-faint);
+}
+
+/* Focus states */
+*:focus-visible {
+  @apply outline-none ring-2 ring-offset-2;
+  ring-color: var(--color-primary);
+}
+
+/* ══════════════════════════════════════════════════
+   Animations
+   ══════════════════════════════════════════════════ */
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--color-shimmer-from) 25%,
+    var(--color-shimmer-via) 50%,
+    var(--color-shimmer-from) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Drag and drop highlight */
+.dropzone-active {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-soft);
+}
+
+/* ══════════════════════════════════════════════════
+   Shader CSS fallback (sem WebGL ou durante lazy load)
+   ══════════════════════════════════════════════════ */
+
+@keyframes drift {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+.shader-css-fallback {
+  background:
+    radial-gradient(ellipse at 30% 20%, #F4D6C5 0%, transparent 55%),
+    radial-gradient(ellipse at 70% 60%, #FBEACB 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 90%, #F4D6C5 0%, transparent 50%),
+    linear-gradient(135deg, #FBF6F0 0%, #F5EBDD 100%);
+  background-size: 200% 200%;
+  animation: drift 20s ease-in-out infinite;
+}
+
+.dark .shader-css-fallback {
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(90, 41, 24, 0.5) 0%, transparent 55%),
+    radial-gradient(ellipse at 70% 60%, rgba(58, 42, 31, 0.6) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 90%, rgba(196, 98, 63, 0.15) 0%, transparent 50%),
+    linear-gradient(135deg, #1A130E 0%, #211812 100%);
+  background-size: 200% 200%;
+  animation: drift 20s ease-in-out infinite;
+}
+
+/* Pulso de glow no CTA primario — terracota */
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(196, 98, 63, 0.4), 0 0 20px rgba(196, 98, 63, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 12px rgba(196, 98, 63, 0.6), 0 0 30px rgba(196, 98, 63, 0.25);
+  }
+}
+
+.btn-glow {
+  animation: glow-pulse 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-glow {
+    animation: none;
+    box-shadow: 0 0 5px rgba(196, 98, 63, 0.4);
+  }
+}
+
+/* Border conic-gradient na dropzone durante drag */
+@property --shader-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes border-rotate {
+  from { --shader-angle: 0deg; }
+  to { --shader-angle: 360deg; }
+}
+
+.dropzone-shimmer {
+  position: relative;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--color-bg-card), var(--color-bg-card)) padding-box,
+    conic-gradient(from var(--shader-angle), #C4623F, #D89A3F, #C4623F) border-box;
+  animation: border-rotate 3s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dropzone-shimmer {
+    animation: none;
+    border: 2px solid var(--color-primary);
+    background: var(--color-bg-card);
+  }
+}
+
+/* Performance: offscreen cards skip rendering */
+.content-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 200px;
+}
+
+/* ══════════════════════════════════════════════════
+   Reduced motion — a11y
+   ══════════════════════════════════════════════════ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Keep pulse for loading skeletons — opacity-only, non-disorienting */
+  .animate-pulse {
+    animation-duration: 2s !important;
+    animation-iteration-count: infinite !important;
+  }
+}

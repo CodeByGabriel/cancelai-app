@@ -1,0 +1,6 @@
+{
+  "sharedByAll": 100,
+  "/": 200,
+  "/privacidade": 120,
+  "comment": "Valores em KB. Baseline medido em 2026-05-13: shared=87.5KB, /=161KB, /privacidade=87.6KB. Budget com ~25% de margem."
+}

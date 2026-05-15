@@ -1,0 +1,279 @@
+{
+  "groundTruth": {
+    "subscriptions": [
+      "netflix",
+      "deezer",
+      "smart fit",
+      "globoplay",
+      "nordvpn",
+      "max"
+    ]
+  },
+  "snapshot": {
+    "subscriptions": [
+      {
+        "id": "23404049-7507-4ac0-a19a-640a5ed6c0ff",
+        "name": "Smart Fit",
+        "originalNames": [
+          "IZ*SmartFit"
+        ],
+        "monthlyAmount": 109.9,
+        "annualAmount": 1318.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-05T03:00:00.000Z",
+            "amount": 109.9,
+            "description": "IZ*SmartFit"
+          },
+          {
+            "date": "2024-11-05T03:00:00.000Z",
+            "amount": 109.9,
+            "description": "IZ*SmartFit"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9117000000000001,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "fitness",
+        "cancelInstructions": "Compareca presencialmente a unidade mais proxima com documento de identidade. Nao e possivel cancelar online.",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "82497cb3-a830-47ad-b20b-b5d259fb6e5e",
+        "name": "Netflix",
+        "originalNames": [
+          "NETFLIX.COM"
+        ],
+        "monthlyAmount": 55.9,
+        "annualAmount": 670.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          },
+          {
+            "date": "2024-11-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9117000000000001,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://www.netflix.com/cancelplan",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "020021d3-844b-4af2-9571-0c7e0453d3d9",
+        "name": "Globoplay",
+        "originalNames": [
+          "GLOBOPLAY"
+        ],
+        "monthlyAmount": 49.9,
+        "annualAmount": 598.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-07T03:00:00.000Z",
+            "amount": 49.9,
+            "description": "GLOBOPLAY"
+          },
+          {
+            "date": "2024-11-07T03:00:00.000Z",
+            "amount": 49.9,
+            "description": "GLOBOPLAY"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9117000000000001,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://globoplay.globo.com/minha-conta/",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "d8f439b0-0ba9-457d-826d-ee64f98022a7",
+        "name": "Deezer",
+        "originalNames": [
+          "DEEZER"
+        ],
+        "monthlyAmount": 34.9,
+        "annualAmount": 418.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-03T03:00:00.000Z",
+            "amount": 34.9,
+            "description": "DEEZER"
+          },
+          {
+            "date": "2024-11-03T03:00:00.000Z",
+            "amount": 34.9,
+            "description": "DEEZER"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.8892,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico de assinatura conhecido",
+          "Consistencia temporal alta"
+        ],
+        "category": "music",
+        "cancelInstructions": "https://www.deezer.com/account/subscription",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "d7d631e9-0e7b-411f-9aa9-e21cbbccbffb",
+        "name": "Max (HBO)",
+        "originalNames": [
+          "PAG*Max"
+        ],
+        "monthlyAmount": 34.9,
+        "annualAmount": 418.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-12T03:00:00.000Z",
+            "amount": 34.9,
+            "description": "PAG*Max"
+          },
+          {
+            "date": "2024-11-12T03:00:00.000Z",
+            "amount": 34.9,
+            "description": "PAG*Max"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9117000000000001,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://www.max.com/account",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "918358e9-e031-44db-b7d2-d09b0c02bdf7",
+        "name": "NordVPN",
+        "originalNames": [
+          "NORDVPN.COM"
+        ],
+        "monthlyAmount": 11.9,
+        "annualAmount": 142.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-10T03:00:00.000Z",
+            "amount": 11.9,
+            "description": "NORDVPN.COM"
+          },
+          {
+            "date": "2024-11-10T03:00:00.000Z",
+            "amount": 11.9,
+            "description": "NORDVPN.COM"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.8892,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta"
+        ],
+        "category": "security",
+        "cancelInstructions": "https://my.nordaccount.com/dashboard/nordvpn/",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "promo"
+      }
+    ],
+    "summary": {
+      "totalMonthlySpending": 297.4,
+      "totalAnnualSpending": 3568.8,
+      "subscriptionCount": 6,
+      "highConfidenceCount": 6,
+      "mediumConfidenceCount": 0,
+      "lowConfidenceCount": 0,
+      "periodStart": "2024-11-01T03:00:00.000Z",
+      "periodEnd": "2024-12-29T03:00:00.000Z",
+      "transactionsAnalyzed": 58
+    },
+    "metadata": {
+      "processedAt": "2026-04-14T01:58:33.219Z",
+      "processingTimeMs": 6,
+      "filesProcessed": 1,
+      "bankFormatsDetected": [
+        "Itaú"
+      ],
+      "version": "1.0.0"
+    },
+    "warnings": [
+      "NordVPN: R$11.90 esta abaixo da faixa tipica (possivel promocao)"
+    ],
+    "installments": [
+      {
+        "description": "AMERICANAS PARC 1/4",
+        "originalDescription": "AMERICANAS PARC 1/4",
+        "amount": 200,
+        "date": "2024-11-15T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 1,
+          "total": 4
+        }
+      },
+      {
+        "description": "AMERICANAS PARC 2/4",
+        "originalDescription": "AMERICANAS PARC 2/4",
+        "amount": 200,
+        "date": "2024-12-15T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 2,
+          "total": 4
+        }
+      },
+      {
+        "description": "AMERICANAS PARC 3/4",
+        "originalDescription": "AMERICANAS PARC 3/4",
+        "amount": 200,
+        "date": "2024-12-21T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 3,
+          "total": 4
+        }
+      }
+    ]
+  }
+}

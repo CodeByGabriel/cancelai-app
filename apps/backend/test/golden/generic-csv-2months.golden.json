@@ -1,0 +1,244 @@
+{
+  "groundTruth": {
+    "subscriptions": [
+      "netflix",
+      "spotify",
+      "google one",
+      "crunchyroll",
+      "alura"
+    ]
+  },
+  "snapshot": {
+    "subscriptions": [
+      {
+        "id": "32efd612-81fb-4a56-88c3-a8ead7bfa03a",
+        "name": "Alura",
+        "originalNames": [
+          "PAG*ALURA"
+        ],
+        "monthlyAmount": 89.9,
+        "annualAmount": 1078.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-15T03:00:00.000Z",
+            "amount": 89.9,
+            "description": "PAG*ALURA"
+          },
+          {
+            "date": "2024-11-15T03:00:00.000Z",
+            "amount": 89.9,
+            "description": "PAG*ALURA"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9117000000000001,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "education",
+        "cancelInstructions": "https://www.alura.com.br/minha-conta",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "bb9cf1fb-27e8-4674-b5d3-618969f289e9",
+        "name": "Netflix",
+        "originalNames": [
+          "NETFLIX.COM"
+        ],
+        "monthlyAmount": 55.9,
+        "annualAmount": 670.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          },
+          {
+            "date": "2024-11-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9117000000000001,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://www.netflix.com/cancelplan",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "6afa3e42-6fad-4e80-aa01-460d1cd5371b",
+        "name": "Crunchyroll",
+        "originalNames": [
+          "CRUNCHYROLL"
+        ],
+        "monthlyAmount": 25,
+        "annualAmount": 300,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-10T03:00:00.000Z",
+            "amount": 25,
+            "description": "CRUNCHYROLL"
+          },
+          {
+            "date": "2024-11-10T03:00:00.000Z",
+            "amount": 25,
+            "description": "CRUNCHYROLL"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9117000000000001,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://www.crunchyroll.com/account",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "5a1225c0-f565-460a-8c25-02eaebdfa2d1",
+        "name": "Spotify",
+        "originalNames": [
+          "SPOTIFY BRASIL"
+        ],
+        "monthlyAmount": 21.9,
+        "annualAmount": 262.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-05T03:00:00.000Z",
+            "amount": 21.9,
+            "description": "SPOTIFY BRASIL"
+          },
+          {
+            "date": "2024-11-05T03:00:00.000Z",
+            "amount": 21.9,
+            "description": "SPOTIFY BRASIL"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.9117000000000001,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta",
+          "Confianca muito alta"
+        ],
+        "category": "music",
+        "cancelInstructions": "https://www.spotify.com/br/account/subscription/",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "31443999-e03d-47a0-bb46-6463f138eec0",
+        "name": "OneDrive",
+        "originalNames": [
+          "GOOGLE*One"
+        ],
+        "monthlyAmount": 9.9,
+        "annualAmount": 118.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2024-12-08T03:00:00.000Z",
+            "amount": 9.9,
+            "description": "GOOGLE*One"
+          },
+          {
+            "date": "2024-11-08T03:00:00.000Z",
+            "amount": 9.9,
+            "description": "GOOGLE*One"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.8892,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico de assinatura conhecido",
+          "Consistencia temporal alta"
+        ],
+        "category": "software",
+        "cancelInstructions": "https://account.microsoft.com/services/",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "promo"
+      }
+    ],
+    "summary": {
+      "totalMonthlySpending": 202.6,
+      "totalAnnualSpending": 2431.2,
+      "subscriptionCount": 5,
+      "highConfidenceCount": 5,
+      "mediumConfidenceCount": 0,
+      "lowConfidenceCount": 0,
+      "periodStart": "2024-11-01T03:00:00.000Z",
+      "periodEnd": "2024-12-28T03:00:00.000Z",
+      "transactionsAnalyzed": 56
+    },
+    "metadata": {
+      "processedAt": "2026-04-14T01:58:33.267Z",
+      "processingTimeMs": 31,
+      "filesProcessed": 1,
+      "bankFormatsDetected": [
+        "Mercado Pago"
+      ],
+      "version": "1.0.0"
+    },
+    "warnings": [
+      "OneDrive: R$9.90 esta abaixo da faixa tipica (possivel promocao)"
+    ],
+    "installments": [
+      {
+        "description": "KABUM PARC 1/4",
+        "originalDescription": "KABUM PARC 1/4",
+        "amount": 200,
+        "date": "2024-11-12T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 1,
+          "total": 4
+        }
+      },
+      {
+        "description": "MERCADO LIVRE PARCELA 1/2",
+        "originalDescription": "MERCADO LIVRE PARCELA 1/2",
+        "amount": 350,
+        "date": "2024-11-27T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 1,
+          "total": 2
+        }
+      },
+      {
+        "description": "KABUM PARC 2/4",
+        "originalDescription": "KABUM PARC 2/4",
+        "amount": 200,
+        "date": "2024-12-12T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 2,
+          "total": 4
+        }
+      }
+    ]
+  }
+}

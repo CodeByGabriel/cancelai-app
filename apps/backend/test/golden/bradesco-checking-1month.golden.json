@@ -1,0 +1,237 @@
+{
+  "groundTruth": {
+    "subscriptions": [
+      "netflix",
+      "spotify",
+      "amazon prime",
+      "duolingo",
+      "adobe"
+    ]
+  },
+  "snapshot": {
+    "subscriptions": [
+      {
+        "id": "5fe731c5-c45b-46e7-85df-74db938f13f3",
+        "name": "Adobe Creative Cloud",
+        "originalNames": [
+          "ADOBE CREATIVE"
+        ],
+        "monthlyAmount": 109,
+        "annualAmount": 1308,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2025-01-03T03:00:00.000Z",
+            "amount": 109,
+            "description": "ADOBE CREATIVE"
+          },
+          {
+            "date": "2024-12-03T03:00:00.000Z",
+            "amount": 109,
+            "description": "ADOBE CREATIVE"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.8818,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta"
+        ],
+        "category": "software",
+        "cancelInstructions": "https://account.adobe.com/plans",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "ff52eb52-e542-4d21-8375-bff93ddc9b36",
+        "name": "Netflix",
+        "originalNames": [
+          "NETFLIX.COM"
+        ],
+        "monthlyAmount": 55.9,
+        "annualAmount": 670.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2025-01-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          },
+          {
+            "date": "2024-12-01T03:00:00.000Z",
+            "amount": 55.9,
+            "description": "NETFLIX.COM"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.8818,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://www.netflix.com/cancelplan",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "09aaa002-d73c-4a7a-a0eb-288b949d9ec6",
+        "name": "Duolingo Plus",
+        "originalNames": [
+          "PAG*Duolingo"
+        ],
+        "monthlyAmount": 42,
+        "annualAmount": 504,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2025-01-10T03:00:00.000Z",
+            "amount": 42,
+            "description": "PAG*Duolingo"
+          },
+          {
+            "date": "2024-12-10T03:00:00.000Z",
+            "amount": 42,
+            "description": "PAG*Duolingo"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.8818,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta"
+        ],
+        "category": "education",
+        "cancelInstructions": "https://www.duolingo.com/settings/subscription",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "2365b7f5-f267-4054-9463-2d0b8b04eb48",
+        "name": "Spotify",
+        "originalNames": [
+          "SPOTIFY"
+        ],
+        "monthlyAmount": 21.9,
+        "annualAmount": 262.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2025-01-05T03:00:00.000Z",
+            "amount": 21.9,
+            "description": "SPOTIFY"
+          },
+          {
+            "date": "2024-12-05T03:00:00.000Z",
+            "amount": 21.9,
+            "description": "SPOTIFY"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.8818,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta"
+        ],
+        "category": "music",
+        "cancelInstructions": "https://www.spotify.com/br/account/subscription/",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      },
+      {
+        "id": "a664598f-e52b-48cc-98a5-64ce88ee4a35",
+        "name": "Amazon Prime",
+        "originalNames": [
+          "AMAZON PRIME"
+        ],
+        "monthlyAmount": 14.9,
+        "annualAmount": 178.8,
+        "occurrences": 2,
+        "transactions": [
+          {
+            "date": "2025-01-08T03:00:00.000Z",
+            "amount": 14.9,
+            "description": "AMAZON PRIME"
+          },
+          {
+            "date": "2024-12-08T03:00:00.000Z",
+            "amount": 14.9,
+            "description": "AMAZON PRIME"
+          }
+        ],
+        "confidence": "high",
+        "confidenceScore": 0.8818,
+        "confidenceReasons": [
+          "Padrao mensal consistente",
+          "Valores muito consistentes",
+          "Servico popular reconhecido",
+          "Consistencia temporal alta"
+        ],
+        "category": "streaming",
+        "cancelInstructions": "https://www.amazon.com.br/hz/mycd/myx",
+        "detectedPeriod": "monthly",
+        "priceRangeFlag": "normal"
+      }
+    ],
+    "summary": {
+      "totalMonthlySpending": 243.7,
+      "totalAnnualSpending": 2924.4,
+      "subscriptionCount": 5,
+      "highConfidenceCount": 5,
+      "mediumConfidenceCount": 0,
+      "lowConfidenceCount": 0,
+      "periodStart": "2024-12-01T03:00:00.000Z",
+      "periodEnd": "2025-01-14T03:00:00.000Z",
+      "transactionsAnalyzed": 45
+    },
+    "metadata": {
+      "processedAt": "2026-04-14T01:58:33.227Z",
+      "processingTimeMs": 5,
+      "filesProcessed": 1,
+      "bankFormatsDetected": [
+        "Bradesco"
+      ],
+      "version": "1.0.0"
+    },
+    "installments": [
+      {
+        "description": "RENNER PARC 2/5",
+        "originalDescription": "RENNER PARC 2/5",
+        "amount": 79.9,
+        "date": "2024-12-15T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 2,
+          "total": 5
+        }
+      },
+      {
+        "description": "MAGALU PARCELADO 1 DE 3",
+        "originalDescription": "MAGALU PARCELADO 1 DE 3",
+        "amount": 299,
+        "date": "2024-12-21T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 1,
+          "total": 3
+        }
+      },
+      {
+        "description": "RENNER PARC 3/5",
+        "originalDescription": "RENNER PARC 3/5",
+        "amount": 79.9,
+        "date": "2025-01-11T03:00:00.000Z",
+        "installmentInfo": {
+          "current": 3,
+          "total": 5
+        }
+      }
+    ]
+  }
+}
